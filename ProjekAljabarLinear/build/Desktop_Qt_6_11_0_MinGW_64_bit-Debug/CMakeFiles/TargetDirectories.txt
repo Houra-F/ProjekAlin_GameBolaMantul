@@ -1,0 +1,5 @@
+C:/Users/User/OneDrive/Dokumen/ProjekAljabarLinear/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/BolaMemantul.dir
+C:/Users/User/OneDrive/Dokumen/ProjekAljabarLinear/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/User/OneDrive/Dokumen/ProjekAljabarLinear/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/User/OneDrive/Dokumen/ProjekAljabarLinear/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/BolaMemantul_autogen_timestamp_deps.dir
+C:/Users/User/OneDrive/Dokumen/ProjekAljabarLinear/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/BolaMemantul_autogen.dir
